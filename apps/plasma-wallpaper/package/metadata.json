@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Id": "org.gnujason.pulseofhumanity",
+        "Name": "Pulse of Humanity",
+        "Description": "Live world population wallpaper",
+        "Version": "5.1.2",
+        "Authors": [
+            {
+                "Name": "gnujason"
+            }
+        ]
+    }
+}
